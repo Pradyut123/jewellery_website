@@ -1,4 +1,5 @@
-import { Switch, Route } from "wouter";
+import { Switch, Route, useLocation } from "wouter";
+import { useEffect } from "react";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -9,18 +10,15 @@ import Collections from "@/pages/Collections";
 import ProductDetail from "@/pages/ProductDetail";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
-import { ScrollToTop } from "@/components/ScrollToTop"; // Helper we'll define inline or assume
 
 // Helper to scroll to top on route change
 function ScrollToTopWrapper() {
-  const { useEffect } = require("react");
-  const { useLocation } = require("wouter");
   const [location] = useLocation();
-  
+
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [location]);
-  
+
   return null;
 }
 
