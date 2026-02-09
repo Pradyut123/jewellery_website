@@ -83,6 +83,8 @@ export default {
         },
       },
       fontFamily: {
+        heading: ["var(--font-heading)"],
+        body: ["var(--font-body)"],
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
